@@ -1,0 +1,487 @@
+.security-container {
+  padding: 30px;
+  background: linear-gradient(135deg, #0f1419, #1a2332);
+  min-height: 100vh;
+  color: white;
+}
+
+.security-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.security-content {
+  height: 100vh;
+  overflow-y: auto;
+  padding: 20px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.security-content::-webkit-scrollbar {
+  display: none;
+}
+
+.security-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.security-title h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.system-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.system-status.home {
+  background: rgba(52, 152, 219, 0.2);
+  border: 1px solid #3498db;
+  color: #3498db;
+}
+
+.system-status.away {
+  background: rgba(231, 76, 60, 0.2);
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Arming Controls */
+.arming-controls {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.arming-controls h3 {
+  margin: 0 0 20px 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.3rem;
+}
+
+.arm-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.arm-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.arm-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.arm-btn.active {
+  background: rgba(52, 152, 219, 0.2);
+  border-color: #3498db;
+  color: #3498db;
+  box-shadow: 0 4px 20px rgba(52, 152, 219, 0.3);
+}
+
+.arm-icon {
+  font-size: 2rem;
+}
+
+/* Security Tabs */
+.security-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  overflow-x: auto;
+}
+
+.tab {
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tab.active {
+  background: rgba(231, 76, 60, 0.2);
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+/* Sensor Cards */
+.sensors-grid,
+.users-list,
+.alerts-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.sensor-card,
+.alert-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 15px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-name,
+.user-status,
+.fp-id {
+  font-size: 0.9rem;
+  color: white;
+}
+
+.smoke-gas-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sensor-status.alarm {
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.sensor-status.normal {
+  color: #27ae60;
+  border: 1px solid #27ae60;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.sensor-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.sensor-icon {
+  font-size: 2rem;
+}
+
+.sensor-info h4,
+.user-name {
+  margin: 0 0 5px 0;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.sensor-status {
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.sensor-status.normal {
+  background: rgba(39, 174, 96, 0.2);
+  color: #27ae60;
+}
+
+.user-status {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.alert-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.alert-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.alert-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.alert-message {
+  font-weight: 600;
+}
+
+.alert-timestamp {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.delete-alert-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.delete-alert-btn:hover {
+  color: #e74c3c;
+}
+
+.custom-input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}
+
+@media screen and (max-width: 428px) {
+  .security-container {
+    padding: 15px;
+  }
+
+  .security-content {
+    padding: 15px;
+    height: calc(100vh - 30px);
+  }
+
+  .security-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+  }
+
+  .security-title {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .security-title h1 {
+    font-size: 2rem;
+  }
+
+  .system-status {
+    padding: 8px 16px;
+    font-size: 0.8rem;
+    width: 100%;
+  }
+
+  .status-indicator {
+    width: 10px;
+    height: 10px;
+  }
+
+  .arming-controls {
+    padding: 20px;
+    margin-bottom: 25px;
+  }
+
+  .arming-controls h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+
+  .arm-buttons {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+  }
+
+  .arm-btn {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 15px 20px;
+    min-width: auto;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .arm-icon {
+    font-size: 1.5rem;
+  }
+
+  .security-tabs {
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 25px;
+    padding-bottom: 5px;
+  }
+
+  .tab {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .sensors-grid,
+  .users-list,
+  .alerts-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .sensor-card,
+  .alert-card {
+    padding: 18px;
+  }
+
+  .user-card {
+    padding: 15px 18px;
+    gap: 8px;
+  }
+
+  .sensor-header {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .sensor-icon {
+    font-size: 1.8rem;
+  }
+
+  .sensor-info h4,
+  .user-name {
+    font-size: 1rem;
+  }
+
+  .sensor-status {
+    padding: 5px 10px;
+    font-size: 0.75rem;
+  }
+
+  .battery-level,
+  .user-status {
+    font-size: 0.85rem;
+  }
+
+  .last-triggered,
+  .last-used {
+    margin-top: 8px;
+    font-size: 0.75rem;
+  }
+
+  .alert-card {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .alert-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 1.3rem;
+  }
+
+  .alert-message {
+    font-size: 0.9rem;
+  }
+
+  .alert-timestamp {
+    font-size: 0.75rem;
+  }
+
+  .delete-alert-btn {
+    position: static;
+    margin-top: 5px;
+    font-size: 0.9rem;
+  }
+
+  .smoke-gas-section {
+    gap: 15px;
+  }
+
+  .user-name,
+  .user-status,
+  .fp-id {
+    font-size: 0.85rem;
+  }
+}

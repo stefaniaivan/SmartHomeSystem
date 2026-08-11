@@ -25,12 +25,12 @@ A complete residential automation system with a three-tier cloud-native architec
 
 ## Technologies
 
-**Backend:** Java, Spring Boot, Spring Security, Spring Data JPA, WebSocket/STOMP, Server-Sent Events
-**Frontend:** React, JavaScript, CSS
-**Hardware:** Arduino Yun, C++
-**Database:** MySQL
-**Cloud:** AWS (S3, Elastic Beanstalk, RDS)
-**Security:** JWT
+* **Backend:** Java, Spring Boot, Spring Security, Spring Data JPA, WebSocket/STOMP, Server-Sent Events
+* **Frontend:** React, JavaScript, CSS
+* **Hardware:** Arduino Yun, C
+* **Database:** MySQL
+* **Cloud:** AWS (S3, Elastic Beanstalk, RDS)
+* **Security:** JWT
 
 ## Communication
 
